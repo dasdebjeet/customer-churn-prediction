@@ -4,8 +4,10 @@ An end-to-end Data Science and Machine Learning project focused on identifying c
 
 ## Overview
 
-Customer churn is a significant business challenge for subscription-based businesses. Losing existing customers directly impacts recurring revenue and increases customer acquisition costs.<br>
-This project aims to develop a machine learning system that identifies customers with a high likelihood of discontinuing their services.<br>
+Customer churn is a significant business challenge for subscription-based businesses. Losing existing customers directly impacts recurring revenue and increases customer acquisition costs.
+
+This project aims to develop a machine learning system that identifies customers with a high likelihood of discontinuing their services.
+
 Beyond model development, the project explores the complete Data Science lifecycle, from data exploration and feature engineering to model evaluation, explainability, and deployment.
 
 ## Business Objectives
